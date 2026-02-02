@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "God of War", "God of War.vcxproj", "{62AE3171-DC4E-48C3-95A1-E6E3DEE1AFC7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		GOW|x64 = GOW|x64
+		GOWR|x64 = GOWR|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{62AE3171-DC4E-48C3-95A1-E6E3DEE1AFC7}.GOW|x64.ActiveCfg = GOW|x64
+		{62AE3171-DC4E-48C3-95A1-E6E3DEE1AFC7}.GOW|x64.Build.0 = GOW|x64
+		{62AE3171-DC4E-48C3-95A1-E6E3DEE1AFC7}.GOWR|x64.ActiveCfg = GOWR|x64
+		{62AE3171-DC4E-48C3-95A1-E6E3DEE1AFC7}.GOWR|x64.Build.0 = GOWR|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {843BD522-4351-49E2-ADB6-6475222FCA86}
+	EndGlobalSection
+EndGlobal
